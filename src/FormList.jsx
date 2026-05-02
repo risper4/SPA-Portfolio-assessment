@@ -1,0 +1,16 @@
+export default function FormList({ projects }) {
+
+    return (
+        <div>
+            <ul>
+                {projects.map((project, index) => (
+                    <li key={index}>
+                        <h4>{project.title}</h4>
+                        <p>{project.description}</p>
+                    </li>
+                )
+                )}
+            </ul>
+        </div>
+    )
+}
