@@ -13,45 +13,47 @@ export default function Form({addingProject, query, setQuery}) {
         setFormData({title : '', description : ''})
     }
 
-    function handleQuery(event) {
-        setQuery(event.target.value)
-    }
+    
 
 
     return (
         <>
         <div>
             <h2><a href="Projects">Projects</a></h2>
-            <h3>Add project</h3>
             <div>
+                <h4>Search projects</h4>
                 <input 
                    type="text" 
                    placeholder="Search project"
                    name="query"
                    value={query}
-                   onChange={handleChange}
+                   onChange={(event) => setQuery(event.target.value)}
                 />
             </div>
+            <h3>Add project</h3>
             <form onSubmit={handleSubmit} className="frm">
-                 <label>Title:
+                 
+                 <label>Title</label>
                     <input 
                        type = "text" 
                        name = 'title'
                        value = {formData.title}
                        onChange = {handleChange}
+                       placeholder="Title"
                  />
-                 </label>
+                 
                  
                  <br/>
-                 <label>Description:
+                 <label>Description</label>
                     <textarea
                        type = "text"
                        name = "description"
                        value = {formData.description}
                        onChange = {handleChange}
                        rows={5}
+                       placeholder="Description"
                  />
-                 </label>
+                 
                  
                  <br/>
                 <button type="submit" className="btn">Submit</button>

@@ -26,7 +26,7 @@ function App() {
         <Header/>
         <Hero/>
         <Form addingProject = {addProject} query = {query} setQuery = {setQuery}/>
-        <FormList projects = {filteredProjects}/>
+        <FormList projects = {projects} searchProject = {filteredProjects}/>
         <Contact/>
         <Footer/>
       </div>

@@ -1,4 +1,4 @@
-export default function FormList({projects}) {
+export default function FormList({projects, searchProject}) {
    
     return (
         <div>

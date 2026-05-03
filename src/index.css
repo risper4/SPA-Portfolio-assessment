@@ -71,15 +71,16 @@ a:hover {
 }
 
 .frm {
-  display: grid;
-  grid-template-columns: 150px 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 15px;
   align-items: center;
   border: #C084FC solid 1px;
   border-radius: 50px;
-  align-items: center;
+  justify-content: center;
   margin-left: 80px;
   margin-right: 80px;
+  
 }
 
 
