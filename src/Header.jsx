@@ -1,15 +1,15 @@
 export default function Header() {
 
     return (
-       <Header>
+       <header id="header">
         <h1>My Portfolio</h1>
         <nav>
             <ul>
                 <li><a href="Home">Home</a></li>
-                <li><a href="About">About</a></li>
-                <li><a href="Project">Projects</a></li>
+                <li><a href="Projects">Projects</a></li>
+                <li><a href="Contacts">Contacts</a></li>
             </ul>
         </nav>
-       </Header>
+       </header>
     )
 }

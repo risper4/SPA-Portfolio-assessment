@@ -3,7 +3,7 @@ import Form from './Form'
 import FormList from './FormList'
 import Header from './Header'
 import Footer from './Footer'
-import './App.css'
+
 
 function App() {
   
@@ -15,11 +15,13 @@ function App() {
 
   return (
     <>
-      <Header/>
-
-      <Form addProject = {addProject}/>
-      <FormList projects = {projects}/>
-      <Footer/>
+      <div id='all'>
+        <Header/>
+        <Form addingProject = {addProject}/>
+        <FormList projects = {projects}/>
+      
+        <Footer/>
+      </div>
     </>
   )
 }

@@ -1,5 +1,5 @@
-export default function FormList({ projects }) {
-
+export default function FormList({projects = []}) {
+   
     return (
         <div>
             <ul>

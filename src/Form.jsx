@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Form({addProject}) {
+export default function Form({addingProject}) {
     const [formData, setFormData] = useState({title : '', description : ''})
 
     function handleChange(){
@@ -9,7 +9,7 @@ export default function Form({addProject}) {
 
     function handleSubmit(event){
         event.preventDefault()
-        addProject(formData)
+        addingProject(formData)
         setFormData({title : '', description : ''})
     }
 
