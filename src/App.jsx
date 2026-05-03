@@ -10,18 +10,23 @@ import Contact from './Contact'
 function App() {
   
   const [projects, setProjects] = useState([])
+  const [query, setQuery] = useState('')
 
   function addProject(newProject) {
     setProjects([...projects, newProject])
   }
+
+  const filteredProjects = projects.filter((project) => {
+    project.title.toLowerCase().includes(query.toLowerCase())
+  })
 
   return (
     <>
       <div id='all'>
         <Header/>
         <Hero/>
-        <Form addingProject = {addProject} />
-        <FormList projects = {projects}/>
+        <Form addingProject = {addProject} query = {query} setQuery = {setQuery}/>
+        <FormList projects = {filteredProjects}/>
         <Contact/>
         <Footer/>
       </div>
