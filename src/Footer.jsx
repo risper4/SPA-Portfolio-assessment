@@ -2,8 +2,8 @@ export default function Footer() {
 
     return (
         <footer>
-            <p>Gmail: risperwanjikugichia@gmail</p>
-            <p>© 2026.</p>
+           
+            <p>© 2026. Gichia</p>
         </footer>
     )
 }

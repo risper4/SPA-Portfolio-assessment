@@ -17,8 +17,9 @@ export default function Form({addingProject}) {
     return (
         <>
         <div>
+            <h2><a href="Projects">Projects</a></h2>
             <h3>Add project</h3>
-            <form onSubmit={handleSubmit}>
+            <form onSubmit={handleSubmit} className="frm">
                  <label>Title:
                     <input 
                        type = "text" 
@@ -30,17 +31,20 @@ export default function Form({addingProject}) {
                  
                  <br/>
                  <label>Description:
-                    <input
+                    <textarea
                        type = "text"
                        name = "description"
                        value = {formData.description}
                        onChange = {handleChange}
+                       rows={5}
                  />
                  </label>
                  
                  <br/>
-                <button type="submit">Submit</button>
+                <button type="submit" className="btn">Submit</button>
             </form>
+           
+
         </div>
             
             

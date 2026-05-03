@@ -1,7 +1,8 @@
-export default function FormList({projects = []}) {
+export default function FormList({projects}) {
    
     return (
         <div>
+            <h3>Form List</h3>
             <ul>
                 {projects.map((project, index) => (
                     <li key={index}>
