@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "title": "Calculator Project",
+      "description": "A modern calculator program that operates simple operations",
+      "id": "NPMGRbpIwO4"
+    },
+    {
+      "title": "Race car simulator",
+      "description": "A simple race car game for players to per take in a friendly competition",
+      "id": "yIjGPHbIFU8"
+    },
+    {
+      "title": "Online  portfolio",
+      "description": "A personal portfolio for my work majorly on Frontend development",
+      "id": "pPHcPxu-EtI"
+    },
+    {
+      "title": "Online  dictionary",
+      "description": "An online dictionary that allows search of words and their definitions",
+      "id": "MhQliMkX1g0"
+    }
+  ],
+  "$schema": ["./node_modules/json-server/schema.json"]
+}

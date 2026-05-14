@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Form from './Form'
 import FormList from './FormList'
 import Header from './Header'
@@ -12,12 +12,26 @@ function App() {
   const [projects, setProjects] = useState([])
   const [query, setQuery] = useState('')
 
+  useEffect(() => {
+    fetch ('http://localhost:3000/projects')
+    .then((response) => {
+      if(!response.ok){
+        throw new Error('Error occurred')
+      }else{
+        return response.json()
+      }
+    })
+    .then((data) => setProjects(data))
+    .catch((error) => console.log(error))
+  })
+
+
   function addProject(newProject) {
     setProjects([...projects, newProject])
   }
 
   const filteredProjects = projects.filter((project) => {
-    project.title.toLowerCase().includes(query.toLowerCase())
+    return project.title.toLowerCase().includes(query.toLowerCase())
   })
 
   return (
@@ -26,7 +40,7 @@ function App() {
         <Header/>
         <Hero/>
         <Form addingProject = {addProject} query = {query} setQuery = {setQuery}/>
-        <FormList projects = {projects} searchProject = {filteredProjects}/>
+        <FormList projects = {filteredProjects} />
         <Contact/>
         <Footer/>
       </div>
